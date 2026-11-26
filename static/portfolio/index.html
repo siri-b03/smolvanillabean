@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siri Vennela Badhe · Designing intelligent experiences</title>
+<meta name="description" content="Human-centred AI, interaction design and prototyping. Portfolio of Siri Vennela Badhe.">
+<style>
+  :root {
+    --bg: #eaf4ff;
+    --ink: #18314f;
+    --muted: #5b6d82;
+    --accent: #2f6fe4;
+    --soft: #cfe0ff;
+    --line: rgba(24, 49, 79, 0.15);
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  nav {
+    display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;
+    padding: 1rem 1.5rem; border-bottom: 1px dashed var(--line);
+    font-size: 1.1rem;
+  }
+  nav a { text-decoration: none; color: var(--ink); }
+  nav a:hover { color: var(--accent); }
+  nav .name { margin-right: auto; font-weight: bold; }
+  main { max-width: 760px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .eyebrow { font-size: 0.85rem; letter-spacing: 0.15rem; color: var(--muted); text-transform: uppercase; }
+  h1 { font-size: 2.4rem; line-height: 1.15; margin: 0.4rem 0 0.6rem; }
+  .sub { color: var(--accent); margin: 0; }
+  h2 { margin-top: 2.8rem; border-bottom: 1px dashed var(--line); padding-bottom: 0.3rem; }
+  .chips { margin: 1rem 0; }
+  .chip {
+    display: inline-block; font-size: 0.8rem; padding: 0.15rem 0.7rem;
+    border-radius: 999px; margin: 0 0.35rem 0.35rem 0;
+    background: var(--soft); color: var(--ink);
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 1.3rem 1.5rem; margin: 1.3rem 0;
+    box-shadow: 3px 3px 0 var(--soft);
+  }
+  .num { font-family: "Courier New", monospace; color: var(--accent); font-size: 0.9rem; }
+  .card h3 { margin: 0.1rem 0 0.3rem; font-size: 1.3rem; }
+  .role { font-size: 0.9rem; color: var(--muted); margin-bottom: 0.8rem; }
+  .card ul { padding-left: 1.2rem; margin: 0.4rem 0; }
+  .card li { margin-bottom: 0.25rem; }
+  .why { font-style: italic; color: var(--muted); margin-top: 0.8rem; }
+  .placeholder { color: var(--muted); font-style: italic; }
+  iframe { width: 100%; max-width: 760px; height: 450px; border: 1px solid var(--line); border-radius: 8px; margin-top: 0.6rem; }
+  table { width: 100%; border-collapse: collapse; margin: 0.6rem 0; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--accent); font-weight: normal; }
+  .featured { border-color: var(--accent); }
+  footer { text-align: center; color: var(--muted); padding: 2rem 0; font-size: 0.9rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="name">Siri Vennela Badhe</span>
+  <a href="#work">work</a>
+  <a href="#figma">figma</a>
+  <a href="#about">about</a>
+  <a href="#contact">contact</a>
+  <a href="https://smolvanillabean.pages.dev/" title="my site">🍦 site</a>
+</nav>
+
+<main>
+  <p class="eyebrow">Portfolio · 2026</p>
+  <h1>Designing intelligent experiences.</h1>
+  <p class="sub">Human-centred AI · Interaction design · Prototyping</p>
+
+  <p>I'm a Computer Science master's student at KIT. I'm interested in how intelligent systems can become easier to understand, more useful, and more trustworthy through thoughtful interaction design. I work across the whole chain: understanding the user, sketching and prototyping in Figma, and building the front end myself.</p>
+
+  <div class="chips">
+    <span class="chip">Human-Computer Interaction</span>
+    <span class="chip">AI &amp; UX</span>
+    <span class="chip">Figma</span>
+    <span class="chip">Prototyping</span>
+    <span class="chip">HTML / CSS</span>
+  </div>
+
+  <h2 id="work">Selected work</h2>
+
+  <div class="card featured">
+    <p class="num">01</p>
+    <h3>AI-powered product experiences</h3>
+    <div class="role">Software Developer · Praval Infotech, Hyderabad · 11/2025 – 03/2026</div>
+    <p><strong>The problem:</strong> people who need answers from a database often can't write SQL, so they depend on others to pull the data for them.</p>
+    <p><strong>What I worked on:</strong></p>
+    <ul>
+      <li>Natural-language querying so non-technical users can ask questions in plain language</li>
+      <li>[Conversational flow and how the system handles unclear questions]</li>
+      <li>[Interface decisions, e.g. how results and errors are shown]</li>
+      <li>Worked with LLMs, including prompt engineering, model integration and workflow automation</li>
+      <li>Performed model evaluation, debugging and fine-tuning to improve accuracy and reliability</li>
+      <li>Joined weekly client meetings to prioritise product functions; presented to the client and contributed to go-to-market decks</li>
+    </ul>
+  </div>
+
+  <div class="card" id="figma">
+    <p class="num">02</p>
+    <h3>Interaction design &amp; prototyping</h3>
+    <div class="role">Design system for smolvanillabean · Figma · 2026</div>
+    <p><strong>Overview:</strong> a design system for my personal site, built in Figma in four layers, and then coded into the site.</p>
+    <ul>
+      <li><strong>Foundations:</strong> colour, typography scale, shape and elevation, spacing tokens</li>
+      <li><strong>Controls:</strong> buttons, navigation, form fields, and their default, hover and focus states</li>
+      <li><strong>Content:</strong> cards, journal and guestbook entries, panels</li>
+      <li><strong>Patterns:</strong> page layout, sidebar, and sessions</li>
+    </ul>
+    <p><strong>Problem:</strong> a hand-coded site has to stay consistent across many small pages without a framework doing that for me.</p>
+    <p><strong>Research and decisions:</strong> [what informed the choices, e.g. accessibility contrast, how components were named]</p>
+    <p><strong>Reflection:</strong> camera access, forms and media playback are built in code, not in Figma. The handoff has to say that clearly. I haven't run usability tests on this yet; that's the next step I'd take.</p>
+    <p><a href="https://www.figma.com/design/8ta15Hv7meCrZjtMCj9n4T/Untitled?node-id=0-1&t=K660aUbcgKhQKCxo-1" target="_blank" rel="noopener">Open the Figma file →</a></p>
+    <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/proto/8ta15Hv7meCrZjtMCj9n4T/Untitled?node-id=2-35&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&embed-host=share" allowfullscreen></iframe>
+  </div>
+
+  <div class="card">
+    <p class="num">03</p>
+    <h3>Human-centred computing</h3>
+    <div class="role">KIT · M.Sc. Computer Science · Human-Robot Interaction research</div>
+    <p>My academic work looks at how people experience intelligent systems. Current focus areas:</p>
+    <ul>
+      <li>Human-Computer Interaction and Human-Robot Interaction</li>
+      <li>Multimodal AI and explainable AI</li>
+      <li><strong>In progress:</strong> designing a user study with a mobile robot to test whether embodied movement affects vocabulary learning and engagement</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <p class="num">03b</p>
+    <h3>Research and projects</h3>
+    <div class="role">Machine learning and accessibility</div>
+    <ul>
+      <li><strong>Crop Yield Prediction Using Machine Learning Algorithms</strong> (AICCONF 2024, peer-reviewed proceedings): compared Random Forest, Gradient Boosting and Support Vector Regression on soil, climate and yield data, evaluated with MSE, RMSE and R².</li>
+      <li><strong>Multilingual Visual Description and Captioning for Enhanced Accessibility</strong> (2023–2024): image and video captioning for visually impaired users, with translation and text-to-speech; evaluated with BLEU, METEOR and ROUGE.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <p class="num">04</p>
+    <h3>Building for the web</h3>
+    <div class="role">smolvanillabean · HTML · CSS · Cloudflare Pages</div>
+    <p>My personal site is hand-coded HTML and CSS, with no framework. It's responsive, uses a small set of reusable components, and is designed from the Figma system in section 02. Building it myself means I can see what a design costs to implement, and I can talk to engineers in their terms.</p>
+    <p><a href="https://smolvanillabean.pages.dev/" target="_blank" rel="noopener">Visit the site →</a></p>
+  </div>
+
+  <h2 id="about">About</h2>
+  <p>Computer Science M.Sc. student at Karlsruhe Institute of Technology, with professional experience in software development, data science and applied AI. Earlier, I worked at Providence Global Center on software test automation and clinical-systems integration (2023–2025). Co-author of a published machine learning paper (AICCONF 2024). Mother tongue Telugu; English and Hindi C2; German A2, learning now.</p>
+
+  <h2>Skills</h2>
+  <div class="chips">
+    <span class="chip">Figma · prototyping</span>
+    <span class="chip">HCI · HRI · user studies</span>
+    <span class="chip">LLMs · RAG · NL2SQL</span>
+    <span class="chip">Python · SQL · R</span>
+    <span class="chip">Azure AI Foundry</span>
+    <span class="chip">Git · GitHub · Jupyter</span>
+    <span class="chip">HTML · CSS</span>
+    <span class="chip">Test automation (Eggplant)</span>
+  </div>
+
+  <h2 id="contact">Contact</h2>
+  <p>Email: <a href="mailto:vennela.badhe@gmail.com">vennela.badhe@gmail.com</a></p>
+  <p><a href="https://www.linkedin.com/in/siri-vennela-b-6645a3237/" target="_blank" rel="noopener">LinkedIn →</a> · <a href="CV_Siri_Vennela_Badhe_EN.pdf" target="_blank" rel="noopener">View CV (PDF) →</a></p>
+</main>
+
+<footer>
+  Siri Vennela Badhe · Karlsruhe, Germany · 2026
+</footer>
+
+</body>
+</html>
